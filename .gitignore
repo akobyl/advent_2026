@@ -1,0 +1,6 @@
+/target
+# AoC asks that puzzle inputs not be shared/committed
+/inputs/
+/.session
+.*.sw[po]
+.idea/
