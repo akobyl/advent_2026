@@ -1,0 +1,6 @@
+{
+    "rust-analyzer.testExplorer": true,
+    "lldb.launch.initCommands": [
+        "type summary add --no-value --python-script \"return repr(chr(valobj.GetValueAsUnsigned()))\" char32_t"
+    ]
+}
