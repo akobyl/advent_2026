@@ -21,11 +21,13 @@ Solutions for 2026 Advent of Code in Rust.  See AGENTS.md for AI assistance rule
 ## Current benchmarks
 
 ```
-Day 01  part1 225441216               98.89µs   part2 62025920                86.89µs
-Day 02  part1 3840                    47.23µs   part2 6493                   154.01µs
-Day 03  part1 355                    255.16µs   part2 1573                    10.41ms
-Day 04  part1 7893                   417.17µs   part2 1995                     2.05ms
-Day 05  part1 25131                   73.27µs   part2 40235559                 3.39ms
-Day 06  part1 1024                   657.96µs   part2 34,52                  590.41µs
-total wall time: 12.09ms
+Day 01  part1 225441216               88.69µs   part2 62025920               104.33µs
+Day 02  part1 3840                    31.37µs   part2 6493                   153.13µs
+Day 03  part1 355                    207.65µs   part2 1573                     9.54ms
+Day 04  part1 7893                   360.29µs   part2 1995                     1.90ms
+Day 05  part1 25131                   62.24µs   part2 40235559                 3.20ms
+Day 06  part1 1024                   636.69µs   part2 34,52                  603.92µs
+Day 07  part1 16535,17531            807.96µs   part2 part2                  497.69µs
+Day 08  part1 gvhjrvqpmrhjqpmg        35.48µs   part2 qvrmgjqpmgvhjqpr         8.92µs
+total wall time: 11.31ms
 ```
